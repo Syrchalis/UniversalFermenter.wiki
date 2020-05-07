@@ -57,6 +57,7 @@ These processes have many fields to tweak how the process works:
     </comps>
 ```
 ![](https://i.imgur.com/b4EovrE.png)
+
 First of, **showProductIcon** is defined once per comp (outside the processes tags). If true it will show the currently selected process as icon on the building. The default value is true. If the building has only one process this value will be false. The player can turn off these icons globally in the settings as well, so feel free to leave this on.
 
 The above fields all contain the default values, except for the thingDef and ingredientFilter. The default values and the above example are both based on the vanilla beer fermentation process.
