@@ -4,4 +4,4 @@ If you want to use universal fermenter for your mod, I ask you to add it as depe
 
 * [Adding to existing things](https://github.com/Syrchalis/UniversalFermenter/wiki/Adding-processes-to-existing-things)
 * Adding to new things
-* The possible fields explained
+* Features
