@@ -1,5 +1,6 @@
 Universal Fermenter allows many fields to be defined to change how the fermentation process works and what it is affected by.
 
+### Basic structure
 To define a process you first need to add the universal fermenter comp to a building:
 ```xml
     <comps>
@@ -23,7 +24,7 @@ After this you can add a list of processes:
       </li>
     </comps>
 ```
-
+### Fields
 These processes have many fields to tweak how the process works:
 
 ![](https://i.imgur.com/b4EovrE.png)
