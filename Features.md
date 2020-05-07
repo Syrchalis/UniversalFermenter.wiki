@@ -58,6 +58,8 @@ These processes have many fields to tweak how the process works:
 ```
 The above fields all contain the default values, except for the thingDef and ingredientFilter. The default values and the above example are both based on the vanilla beer fermentation process.
 
+If you don't wish to change a field you can just omit it entirely, the comp will use the default value then.
+
 **thingDef** defines what product is produced when the process is finished
 **ingredientFilter** works like it does for vanilla and defines what things can be put in the fermenter for this process
 **usesTemperature** is either true or false, if false the building will ignore temperature
