@@ -43,14 +43,14 @@ These processes have many fields to tweak how the process works:
             <ruinedPerDegreePerHour>2.5</ruinedPerDegreePerHour>
             <speedBelowSafe>0.1</speedBelowSafe>
             <speedAboveSafe>1.0</speedAboveSafe>
-            <baseFermentationDuration>6</baseFermentationDuration> <!-- in days -->
+            <processDays>6</processDays>
             <maxCapacity>25</maxCapacity>
             <efficiency>1.0</efficiency>
             <sunFactor>1.0~1.0</sunFactor>
             <rainFactor>1.0~1.0</rainFactor>
             <snowFactor>1.0~1.0</snowFactor>
             <windFactor>1.0~1.0</windFactor>
-            <graphSuffix></graphSuffix>
+            <graphicSuffix></graphSuffix>
           </li>
         </processes>
       </li>
@@ -67,7 +67,7 @@ The above fields all contain the default values, except for the thingDef and ing
 **speedBelowSafe** is the speed the product processes below the safe temperature
 **speedAboveSafe** is the speed the product processes above the safe temperature
 If the temperature is between the safe and ideal temperature, the speed will be lerped between the ideal temperature speed (100%) and the speedBelowSafe or speedAboveSafe, depending on which end of the safe temperature range the temperature is.
-**baseFermentationDuration** is the duration in days the product takes to process
+**processDays** is the duration in days the product takes to process
 **maxCapacity** is the capacity for the ingredient
 **efficiency** is the conversion rate, so at a 0.5 (50%) efficiency and 20 maxCapacity you put 20 ingredient items in and get 10 product items out
 **sun- rain- snow- windFactor** speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
