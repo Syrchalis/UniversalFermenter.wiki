@@ -1,4 +1,7 @@
 Universal Fermenter allows many fields to be defined to change how the fermentation process works and what it is affected by.
+1. [Basic structure](https://github.com/Syrchalis/UniversalFermenter/wiki/Features#basic-structure)
+2. [Fields](https://github.com/Syrchalis/UniversalFermenter/wiki/Features#fields)
+3. [Other features](https://github.com/Syrchalis/UniversalFermenter/wiki/Features#other-features)
 
 ### Basic structure
 To define a process you first need to add the universal fermenter comp to a building:
