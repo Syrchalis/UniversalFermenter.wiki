@@ -60,17 +60,17 @@ The above fields all contain the default values, except for the thingDef and ing
 
 If you don't wish to change a field you can just omit it entirely, the comp will use the default value then.
 
-**thingDef** defines what product is produced when the process is finished
-**ingredientFilter** works like it does for vanilla and defines what things can be put in the fermenter for this process
-**usesTemperature** is either true or false, if false the building will ignore temperature
-**temperatureSafe** defines the float range of safe temperature, syntax is `x~y` with x being the minimum safe temperature and y being the maximum safe temperature
-**temperatureIdeal** is the same for ideal temperature, in this temperature range the speed will be 100%
-**ruinedPerDegreePerHour** is how fast the product gets ruined by temperature outside the safe temperature range, the value is in percent per degree per hour, so 2.5 means that the product gets ruined 2.5% per degree outside the safe temperature range per hour
-**speedBelowSafe** is the speed the product processes below the safe temperature
-**speedAboveSafe** is the speed the product processes above the safe temperature
+* **thingDef** defines what product is produced when the process is finished
+* **ingredientFilter** works like it does for vanilla and defines what things can be put in the fermenter for this process
+* **usesTemperature** is either true or false, if false the building will ignore temperature
+* **temperatureSafe** defines the float range of safe temperature, syntax is `x~y` with x being the minimum safe temperature and y being the maximum safe temperature
+* **temperatureIdeal** is the same for ideal temperature, in this temperature range the speed will be 100%
+* **ruinedPerDegreePerHour** is how fast the product gets ruined by temperature outside the safe temperature range, the value is in percent per degree per hour, so 2.5 means that the product gets ruined 2.5% per degree outside the safe temperature range per hour
+* **speedBelowSafe** is the speed the product processes below the safe temperature
+* **speedAboveSafe** is the speed the product processes above the safe temperature
 If the temperature is between the safe and ideal temperature, the speed will be lerped between the ideal temperature speed (100%) and the speedBelowSafe or speedAboveSafe, depending on which end of the safe temperature range the temperature is.
-**processDays** is the duration in days the product takes to process
-**maxCapacity** is the capacity for the ingredient
-**efficiency** is the conversion rate, so at a 0.5 (50%) efficiency and 20 maxCapacity you put 20 ingredient items in and get 10 product items out
-**sun- rain- snow- windFactor** speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
-**graphicSuffix** allows you to define a suffix for your building that gets used when it contains ingredients, this can be useful for open structures like drying racks where you want to display visually that it is full
+* **processDays** is the duration in days the product takes to process
+* **maxCapacity** is the capacity for the ingredient
+* **efficiency** is the conversion rate, so at a 0.5 (50%) efficiency and 20 maxCapacity you put 20 ingredient items in and get 10 product items out
+* **sun- rain- snow- windFactor** speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
+* **graphicSuffix** allows you to define a suffix for your building that gets used when it contains ingredients, this can be useful for open structures like drying racks where you want to display visually that it is full
