@@ -1,5 +1,6 @@
 If you want to add a fermentation (or similar) process to an already existing building - this will usually be the Universal Fermenter itself - you will want to add your process with a patch operation.
-Example: Adding the blueberry wine from the blueberries mod
+
+Example: Adding the blueberry wine from the blueberries mod to the universal fermenter
 ```xml
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName = "UniversalFermenter"]/comps/li[@Class="UniversalFermenter.CompProperties_UniversalFermenter"]/processes</xpath>
