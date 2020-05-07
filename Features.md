@@ -12,14 +12,14 @@ After this you can add a list of processes:
 ```xml
     <comps>
       <li Class="UniversalFermenter.CompProperties_UniversalFermenter">
-        <products>
+        <processes>
           <li>
           ...
           </li>
           <li>
           ...
           </li>
-        </products>
+        </processes>
       </li>
     </comps>
 ```
@@ -29,7 +29,7 @@ These processes have many fields to tweak how the process works:
     <comps>
       <li Class="UniversalFermenter.CompProperties_UniversalFermenter">
         <showProductIcon>true</showProductIcon>
-        <products>
+        <processes>
           <li>
             <thingDef>Beer</thingDef>
             <ingredientFilter>
@@ -52,7 +52,7 @@ These processes have many fields to tweak how the process works:
             <windFactor>1.0~1.0</windFactor>
             <graphSuffix></graphSuffix>
           </li>
-        </products>
+        </processes>
       </li>
     </comps>
 ```
