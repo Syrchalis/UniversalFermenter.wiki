@@ -33,10 +33,12 @@ These processes have many fields to tweak how the process works:
 ![](https://i.imgur.com/b4EovrE.png)
 
 First of, **showProductIcon** is defined once per comp (outside the processes tags). If true it will show the currently selected process as icon on the building. The default value is true. If the building has only one process this value will be false. The player can turn off these icons globally in the settings as well, so feel free to leave this on.
+* **barOffset** is by default (0.0, 0.25), which moves the progress bar slightly above the center. You can adjust this here if that position is impractical for your building.
 ```xml
     <comps>
       <li Class="UniversalFermenter.CompProperties_UniversalFermenter">
         <showProductIcon>true</showProductIcon>
+        <barOffset>(0.0, 0.17)</barOffset>
         <processes>
           <li>
             <thingDef>Beer</thingDef>
@@ -59,6 +61,8 @@ First of, **showProductIcon** is defined once per comp (outside the processes ta
             <snowFactor>1.0~1.0</snowFactor>
             <windFactor>1.0~1.0</windFactor>
             <graphicSuffix></graphSuffix>
+            <colorCoded>true</colorCoded>
+            <color>(128, 64, 128)</color>
           </li>
         </processes>
       </li>
@@ -82,6 +86,8 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * **efficiency** is the conversion rate, so at a 0.5 (50%) efficiency and 20 maxCapacity you put 20 ingredient items in and get 10 product items out
 * **sun- rain- snow- windFactor** are speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
 * **graphicSuffix** allows you to define a suffix for your building that gets used when it contains ingredients, this can be useful for open structures like drying racks where you want to display visually that it is full
+* **colorCoded** only works if your building has a texture with a mask and the mask has an area for the second color defined (black = no color, red = first color, green = second color). If true the green area in the mask will be colored when this process is selected
+* **color** the color that is used for this process if colorCoded is set to true
 
 ### Other features
 * **Ingredient Transfer**
