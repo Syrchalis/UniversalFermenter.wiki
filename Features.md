@@ -88,6 +88,8 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * **graphicSuffix** allows you to define a suffix for your building that gets used when it contains ingredients, this can be useful for open structures like drying racks where you want to display visually that it is full
 * **colorCoded** only works if your building has a texture with a mask and the mask has an area for the second color defined (black = no color, red = first color, green = second color). If true the green area in the mask will be colored when this process is selected
 * **color** the color that is used for this process if colorCoded is set to true
+![](https://i.imgur.com/2g1G3Zh.png)
+
 
 ### Other features
 * **Ingredient Transfer**
