@@ -86,8 +86,7 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * **efficiency** is the conversion rate, so at a 0.5 (50%) efficiency and 20 maxCapacity you put 20 ingredient items in and get 10 product items out
 * **sun- rain- snow- windFactor** are speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
 * **graphicSuffix** allows you to define a suffix for your building that gets used when it contains ingredients, this can be useful for open structures like drying racks where you want to display visually that it is full
-* **colorCoded** only works if your building has a texture with a mask and the mask has an area for the second color defined (black = no color, red = first color, green = second color). If true the green area in the mask will be colored when this process is selected
-You also need to set
+* **colorCoded** only works if your building has a texture with a mask and the mask has an area for the second color defined (black = no color, red = first color, green = second color). If true the green area in the mask will be colored when this process is selected - you also need to set
 `<thingClass>UniversalFermenter.Building_ColorCoded</thingClass>`
 * **color** the color that is used for this process if colorCoded is set to true
 
