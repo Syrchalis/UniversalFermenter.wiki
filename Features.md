@@ -98,7 +98,7 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 
 ↓↓↓
 
-![](https://i.imgur.com/3Lqzyyc.png)
+![](https://i.imgur.com/weYhBIk.png)
 
 
 ### Other features
