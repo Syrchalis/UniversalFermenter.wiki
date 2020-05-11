@@ -61,8 +61,8 @@ First of, **showProductIcon** is defined once per comp (outside the processes ta
             <snowFactor>1.0~1.0</snowFactor>
             <windFactor>1.0~1.0</windFactor>
             <graphicSuffix></graphSuffix>
-            <colorCoded>true</colorCoded>
-            <color>(128, 64, 128)</color>
+            <colorCoded>false</colorCoded>
+            <color>(255, 255, 255)</color> <!-- can also be a value 0 to 1 -->
           </li>
         </processes>
       </li>
