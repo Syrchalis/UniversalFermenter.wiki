@@ -38,7 +38,7 @@ First of, **showProductIcon** is defined once per comp (outside the processes ta
     <comps>
       <li Class="UniversalFermenter.CompProperties_UniversalFermenter">
         <showProductIcon>true</showProductIcon>
-        <barOffset>(0.0, 0.17)</barOffset>
+        <barOffset>(0.0, 0.25)</barOffset>
         <processes>
           <li>
             <thingDef>Beer</thingDef>
