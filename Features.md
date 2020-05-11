@@ -91,9 +91,9 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * **color** the color that is used for this process if colorCoded is set to true
 
 ![](https://i.imgur.com/2g1G3Zh.png)
-
+↓
 ![](https://i.imgur.com/5B8IkA8.png)
-
+↓
 ![](https://i.imgur.com/3Lqzyyc.png)
 
 
