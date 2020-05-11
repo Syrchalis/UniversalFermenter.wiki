@@ -90,6 +90,8 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 `<thingClass>UniversalFermenter.Building_ColorCoded</thingClass>`
 * **color** the color that is used for this process if colorCoded is set to true
 
+Black will not be colored. Red will be colored in whatever color you set in the def or based on the 'stuff' your object is made off (for example brown for wood). Green will be colored in the color that is set for the process if `colorCoded` is true.
+
 ![](https://i.imgur.com/2g1G3Zh.png)
 
 ↓↓↓
