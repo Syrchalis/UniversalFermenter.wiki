@@ -114,3 +114,5 @@ Black will not be colored. Red will be colored in whatever color you set in the 
 ### Other features
 * **Ingredient Transfer**
 If your input item has any ingredients they will be transferred to the output item. This only works if both, input and output, have the `CompIngredients`.
+* **Power & Fuel Support**
+The process will halt automatically if the object uses a power, flickable or fuelable comp and it's not powered, flicked off or has no fuel.
