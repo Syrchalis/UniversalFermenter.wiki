@@ -65,6 +65,7 @@ First of, **showProductIcon** is defined once per comp (outside the processes ta
             <color>(255, 255, 255)</color> <!-- can also be a value 0 to 1 -->
             <usesQuality>false</usesQuality>
             <qualityDays>(1, 2, 3, 4, 5, 6, 7)</qualityDays>
+            <customLabel></customLabel>
           </li>
         </processes>
       </li>
@@ -108,6 +109,7 @@ Black will not be colored. Red will be colored in whatever color you set in the 
 * **usesQuality** set this to true if you want your product to get a quality based on how long it was processed
 * **qualityDays** this is a series of seven numbers that define the days needed to reach a quality level, the first number is how long it takes to reach awful quality and thus the time before there is a product, to skip a quality you can set several numbers to the same value, e.g. (3, 3, 3, 6, 9, 12, 15) means after 3 days you will have a normal quality product, good after 6 days, excellent after 12 and so on, lastly - if you use the quality feature `processDays` will have no effect on the process
 
+* **customLabel** allows naming the button/float menu option for the process directly, if this string is empty or not set the label of the product will be used
 
 
 
