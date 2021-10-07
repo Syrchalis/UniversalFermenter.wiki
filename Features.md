@@ -12,7 +12,8 @@ To define a process you first need to add the universal fermenter comp to a buil
       </li>
     </comps>
 ```
-Your options here are `showProductIcon` which toggles the icon on the barrel on and off, `productIconSize` which controls the size of the icon, `barOffset` which moves the progress bar and `barScale` which scales the progress bar.
+Your options here are `showProductIcon` which toggles the icon on the barrel on and off, `productIconSize` which controls the size of the icon, `barOffset` which moves the progress bar and `barScale` which scales the progress bar. The below numbers are the default values. If you want to use these you can omit these lines entirely.
+
 After this you can add a list of processes:
 ```xml
     <comps>
@@ -123,7 +124,10 @@ Black will not be colored. Red will be colored in whatever color you set in the 
 
 ![](https://i.imgur.com/weYhBIk.png)
 
-
+### Process Types
+`SingleCombined` works like vanilla beer. Ingredients added will be mixed with the ones inside and the progress will be averaged. For example, a barrel with 10 Wort at 50% will be at 25% after adding another 10 Wort. This is a good type for any fermenting process or processes with liquids or if your building is small and will be built a lot, like fermenting barrels.
+`SingleSeperated` treats every stack that is added seperately. Using the above example 10 Wort would be at 50% and another 10 would be at 0%. 50% progress later 10 Beer can be retrieved from the barrel, leaving 10 Wort at 50% inside. This is a good setting for large buildings with high capacities and processes with clearly separable ingredients/products, like a drying rack for wood or meat.
+`MultipleSeperated` allows different processes to run parallely. This makes sense for example for an oven in which different things are baked.
 
 ### Other features
 * **Ingredient Transfer**
