@@ -127,7 +127,7 @@ Black will not be colored. Red will be colored in whatever color you set in the 
 
 `SingleSeperated` treats every stack that is added seperately. Using the above example 10 Wort would be at 50% and another 10 would be at 0%. 50% progress later 10 Beer can be retrieved from the barrel, leaving 10 Wort at 50% inside. This is a good setting for large buildings with high capacities and processes with clearly separable ingredients/products, like a drying rack for wood or meat.
 
-`MultipleSeperated` allows different processes to run parallely. This makes sense for example for an oven in which different things are baked.
+`MultipleSeperated` allows different processes to run parallely. With this setting you could add 10 Grape Mash to the barrel with 10 Wort inside and the processes would run without affecting each other. This makes sense for example for an oven in which different things are baked.
 
 ### Other features
 * **Ingredient Transfer**
