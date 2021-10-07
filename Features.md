@@ -12,7 +12,7 @@ To define a process you first need to add the universal fermenter comp to a buil
       </li>
     </comps>
 ```
-Your options here are `showProductIcon` which toggles the icon on the barrel on and off, `productIconSize` which controls the size of the icon, `barOffset` which moves the progress bar and `barScale` which scales the progress bar. The below numbers are the default values. If you want to use these you can omit these lines entirely.
+Your options here are `showProductIcon` which toggles the icon on the barrel on and off, `productIconSize` which controls the size of the icon, `barOffset` which moves the progress bar and `barScale` which scales the progress bar. The below numbers are the default values. If you want to use these you can omit these lines entirely. Note that the icon isn't shown if there is only one process available.
 
 After this you can add a list of processes:
 ```xml
@@ -38,8 +38,6 @@ These processes have many fields to tweak how the process works:
 
 ![](https://i.imgur.com/b4EovrE.png)
 
-First of, **showProductIcon** is defined once per comp (outside the processes tags). If true it will show the currently selected process as icon on the building. The default value is true. If the building has only one process this value will be false. The player can turn off these icons globally in the settings as well, so feel free to leave this on.
-* **barOffset** is by default (0.0, 0.25), which moves the progress bar slightly above the center. You can adjust this here if that position is impractical for your building.
 ```xml
     <comps>
       <li Class="UniversalFermenter.CompProperties_UniversalFermenter">
