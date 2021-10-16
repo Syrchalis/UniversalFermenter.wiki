@@ -108,3 +108,10 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * `color` the color that is used for this process if colorCoded is set to true
 * `customLabel` allows naming the button/float menu option for the process directly, if this string is empty or not set the label of the product will be used
 * `sun- rain- snow- windFactor` are speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
+
+
+### Other features
+* **Ingredient Transfer**
+If your input item has any ingredients they will be transferred to the output item. This only works if both, input and output, have the component `CompIngredients`.
+* **Power & Fuel Support**
+The process will halt automatically if the object uses a power, flickable or fuelable comp and it's not powered, flicked off or has no fuel.
