@@ -108,29 +108,3 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * `color` the color that is used for this process if colorCoded is set to true
 * `customLabel` allows naming the button/float menu option for the process directly, if this string is empty or not set the label of the product will be used
 * `sun- rain- snow- windFactor` are speed factors depending on sunlight, rainfall, snowfall or wind, the value is lerped between the minimum and maximum possible sunlight/rain/snow/wind and the float range you enter. For example, wind can be between 0 and 3, if you enter a float range 0.5-1.0 the process will run at 50% speed when there is no wind (0), 75% at medium wind (1.5) and 100% at maximum wind (3)
-
-
-Black will not be colored. Red will be colored in whatever color you set in the def or based on the 'stuff' your object is made off (for example brown for wood). Green will be colored in the color that is set for the process if `colorCoded` is true.
-
-![](https://i.imgur.com/2g1G3Zh.png)
-
-↓↓↓
-
-![](https://i.imgur.com/5B8IkA8.png)
-
-↓↓↓
-
-![](https://i.imgur.com/weYhBIk.png)
-
-### Process Types
-`SingleCombined` works like vanilla beer. Ingredients added will be mixed with the ones inside and the progress will be averaged. For example, a barrel with 10 Wort at 50% will be at 25% after adding another 10 Wort. This is a good type for any fermenting process or processes with liquids or if your building is small and will be built a lot, like fermenting barrels.
-
-`SingleSeperated` treats every stack that is added seperately. Using the above example 10 Wort would be at 50% and another 10 would be at 0%. 50% progress later 10 Beer can be retrieved from the barrel, leaving 10 Wort at 50% inside. This is a good setting for large buildings with high capacities and processes with clearly separable ingredients/products, like a drying rack for wood or meat.
-
-`MultipleSeperated` allows different processes to run parallely. With this setting you could add 10 Grape Mash to the barrel with 10 Wort inside and the processes would run without affecting each other. This makes sense for example for an oven in which different things are baked.
-
-### Other features
-* **Ingredient Transfer**
-If your input item has any ingredients they will be transferred to the output item. This only works if both, input and output, have the `CompIngredients`.
-* **Power & Fuel Support**
-The process will halt automatically if the object uses a power, flickable or fuelable comp and it's not powered, flicked off or has no fuel.
